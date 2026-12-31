@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+private/
+recruiting-profile.md
+recruiting-tracker.csv
+!examples/recruiting-profile.md
+!examples/recruiting-tracker.csv
